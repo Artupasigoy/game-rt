@@ -1,0 +1,6 @@
+{
+  "name": "Pak RT: Desa Sukamaju 3D",
+  "description": "Game simulasi kehidupan 3D bergaya The Sims berlatar desa Nusantara. Jadilah Ketua RT 04, kelola kebutuhan diri, layani warga, dan bangun fasilitas desa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

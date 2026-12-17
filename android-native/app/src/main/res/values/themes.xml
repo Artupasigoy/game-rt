@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.PakRT3D" parent="android:Theme.Material.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">#162419</item>
+    </style>
+</resources>
